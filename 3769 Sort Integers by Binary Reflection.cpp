@@ -12,21 +12,42 @@ public:
         return reflejo;
     }
 
-    vector<int> sortByReflection(vector<int>& nums) {
-        int cantidad = nums.size();
+    void quickSort(vector<int>& nums, int inicio, int fin) {
 
-        for (int i = 0; i < cantidad - 1; i++) {
-            for (int j = 0; j < cantidad - i - 1; j++) {
+        if (inicio >= fin) {
+            return;
+        }
 
-                int reflejoActual = reflejar(nums[j]);
-                int reflejoSiguiente = reflejar(nums[j + 1]);
+        int pivote = nums[fin];
+        int reflejoPivote = reflejar(pivote);
+        int i = inicio;
 
-                if (reflejoActual > reflejoSiguiente ||
-                    (reflejoActual == reflejoSiguiente && nums[j] > nums[j + 1])) {
+        for (int j = inicio; j < fin; j++) {
 
-                    int temporal = nums[j];
-                    nums[j] = nums[j + 1];
-                    nums[j + 1] = temporal;
-                }
+            int reflejoActual = reflejar(nums[j]);
+
+            if (reflejoActual < reflejoPivote ||
+                (reflejoActual == reflejoPivote && nums[j] < pivote)) {
+
+                int temporal = nums[i];
+                nums[i] = nums[j];
+                nums[j] = temporal;
+                i++;
             }
         }
+
+        int temporal = nums[i];
+        nums[i] = nums[fin];
+        nums[fin] = temporal;
+
+        quickSort(nums, inicio, i - 1);
+        quickSort(nums, i + 1, fin);
+    }
+
+    vector<int> sortByReflection(vector<int>& nums) {
+
+        quickSort(nums, 0, nums.size() - 1);
+
+        return nums;
+    }
+};

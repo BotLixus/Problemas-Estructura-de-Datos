@@ -1,7 +1,15 @@
 3769. Sort Integers by Binary Reflection EASY
 Leet Code
 
-Ordenar números según el valor de su representación binaria relfejada
+Ordenar números según el valor de su reflexión binaria.
+
+Anteriormente utilicé Bubble Sort, pero lo cambié por Quick Sort para mejorar la eficiencia promedio.
+
+Análisis de complejidad:
+
+Mi código utiliza Quick Sort para ordenar los números según su reflexión binaria. La función reflejar divide cada número entre dos hasta llegar a cero, mientras que Quick Sort realiza las comparaciones y 
+divide el arreglo de forma recursiva. Como los números tienen un tamaño limitado en este problema, la complejidad temporal total es O(n log n) en promedio y O(n²) en el peor caso. 
+La complejidad espacial es O(log n) en promedio y O(n) en el peor caso, debido a las llamadas recursivas.
 
 Enlaces
 

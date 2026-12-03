@@ -5,11 +5,15 @@ Ordenar números según el valor de su reflexión binaria.
 
 Anteriormente utilicé Bubble Sort, pero lo cambié por Quick Sort para mejorar la eficiencia promedio.
 
-Análisis de complejidad:
+Análisis de complejidad
 
-Mi código utiliza Quick Sort para ordenar los números según su reflexión binaria. La función reflejar divide cada número entre dos hasta llegar a cero, mientras que Quick Sort realiza las comparaciones y 
-divide el arreglo de forma recursiva. Como los números tienen un tamaño limitado en este problema, la complejidad temporal total es O(n log n) en promedio y O(n²) en el peor caso. 
-La complejidad espacial es O(log n) en promedio y O(n) en el peor caso, debido a las llamadas recursivas.
+La función reflejar divide cada número entre dos hasta llegar a cero, por lo que su complejidad es O(log número).
+
+La función quickSort utiliza un ciclo para comparar los elementos y recursividad para dividir el arreglo. Su complejidad es O(n log n) en el mejor caso y en promedio, mientras que en el peor caso puede llegar a O(n²) si las particiones quedan desequilibradas.
+
+Como las reflexiones se calculan durante las comparaciones y los números tienen un límite establecido en este problema, la complejidad temporal total del código es O(n log n) en promedio y O(n²) en el peor caso.
+
+La complejidad espacial es O(log n) en promedio y O(n) en el peor caso, debido a las llamadas recursivas de Quick Sort.
 
 Enlaces
 
@@ -17,6 +21,6 @@ https://leetcode.com/problems/sort-integers-by-binary-reflection/description/ PR
 
 https://leetcode.com/u/XDfYtzDiYO/ PERFIL
 
-https://leetcode.com/problems/sort-integers-by-binary-reflection/submissions/2189790523
+https://leetcode.com/problems/sort-integers-by-binary-reflection/submissions/2208440999
 
-https://www.youtube.com/watch?v=nKzGiIX5VAI
+https://studio.youtube.com/video/TLYO85tgu9w/edit

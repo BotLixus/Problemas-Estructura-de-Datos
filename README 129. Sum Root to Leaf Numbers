@@ -1,0 +1,23 @@
+129. Sum Root to Leaf Numbers MEDIUM
+
+LeetCode
+
+Sumar los números que se forman al recorrer los caminos desde la raíz hasta las hojas de un árbol binario.
+
+Utilicé DFS con recursividad porque permite recorrer cada camino y construir los números sin utilizar estructuras adicionales.
+
+Análisis de complejidad
+
+La función recorrer visita cada nodo una sola vez, por lo que la complejidad temporal de todo el código es O(n), donde n es la cantidad de nodos.
+
+La complejidad espacial es O(h), donde h es la altura del árbol, debido a las llamadas recursivas. En el peor caso puede llegar a O(n) si el árbol está desequilibrado.
+
+**Enlaces**
+
+https://leetcode.com/problems/sum-root-to-leaf-numbers/ PROBLEMA
+
+https://leetcode.com/u/XDfYtzDiYO/ PERFIL
+
+https://leetcode.com/problems/sum-root-to-leaf-numbers/submissions/2209599589
+
+https://youtu.be/g9llkhw-dWs

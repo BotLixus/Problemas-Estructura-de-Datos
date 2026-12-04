@@ -1,0 +1,24 @@
+1475. Final Prices With a Special Discount in a Shop EASY
+
+LeetCode
+
+Calcular el precio final de cada producto aplicando como descuento el primer precio posterior que sea menor o igual.
+
+
+Análisis de complejidad
+
+El código utiliza un ciclo for para recorrer los precios y una pila para guardar las posiciones de los productos que todavía no tienen descuento.
+
+Aunque hay un ciclo while dentro del for, cada posición entra y sale de la pila como máximo una vez. Por eso, la complejidad temporal total es O(n), tanto en el mejor como en el peor caso.
+
+La complejidad espacial es O(n), porque utilizamos un vector para guardar los resultados y una pila que puede almacenar hasta n posiciones.
+
+Enlaces
+
+https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/ PROBLEMA
+
+https://leetcode.com/u/XDfYtzDiYO/ PERFIL
+
+https://leetcode.com/problems/final-prices-with-a-special-discount-in-a-shop/submissions/2209097387 SOLUCION
+
+https://youtu.be/zPyZVjjRCMo 
